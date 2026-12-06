@@ -517,3 +517,7 @@ Projeden alıntı yaparken aşağıdaki formatı kullanabilirsiniz:
 **[⬆️ Yukarı Dön](#-tatta-archive-tuz-gölü-disiplinlerarası-araştırma-deposu)**
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
